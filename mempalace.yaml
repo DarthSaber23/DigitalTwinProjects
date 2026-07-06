@@ -13,3 +13,9 @@ rooms:
 - name: general
   description: Files that don't fit other rooms
   keywords: []
+- name: backend
+  description: Files from backend/ (FastAPI)
+  keywords:
+  - backend
+  - fastapi
+  - python

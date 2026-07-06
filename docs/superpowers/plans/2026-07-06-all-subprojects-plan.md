@@ -319,3 +319,21 @@ ctx.restore(); // Prevents heatmap from bleeding outside the polygon
 ```bash
 git commit -am "feat(frontend): implement strict boundary clipping for heatmap"
 ```
+
+### Task 3.3: Sensor to OPC-UA Tag Mapping UI
+
+**Files:**
+- Modify: `frontend/src/components/Dashboard.jsx`
+
+- [ ] **Step 1: Add Mapping UI**
+```jsx
+# Update Dashboard.jsx to include a side panel or modal
+// When a user clicks on a sensor on the canvas, show an input field
+// to map that specific sensor's internal ID to its corresponding OPC-UA tag.
+// Save this mapping in state so it can be used to listen to the right WebSocket messages.
+```
+
+- [ ] **Step 2: Commit**
+```bash
+git commit -am "feat(frontend): add UI to map sensors to OPC-UA tags"
+```

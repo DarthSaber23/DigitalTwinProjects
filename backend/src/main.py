@@ -1,4 +1,4 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, WebSocket
 
 app = FastAPI(title="Digital Twin API")
 
@@ -6,7 +6,7 @@ app = FastAPI(title="Digital Twin API")
 async def health_check():
     return {"status": "ok"}
 
-from fastapi import WebSocket
+
 
 @app.websocket("/ws/sensors")
 async def websocket_endpoint(websocket: WebSocket):
