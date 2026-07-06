@@ -19,3 +19,9 @@ rooms:
   - backend
   - fastapi
   - python
+- name: frontend
+  description: Files from frontend/ (Vite React App)
+  keywords:
+  - frontend
+  - react
+  - vite
