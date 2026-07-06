@@ -6,3 +6,5 @@ pytest
 httpx
 websockets
 python-dotenv
+pytest-mock
+pytest-asyncio
