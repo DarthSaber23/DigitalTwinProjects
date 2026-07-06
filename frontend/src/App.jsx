@@ -14,9 +14,45 @@ function App() {
   };
 
   return (
-    <div>
-      <DrawingStudio />
-      <Dashboard floorPlanJSON={dummyFloorPlanJSON} />
+    <div style={{ height: '100vh', display: 'flex', flexDirection: 'column' }}>
+      <header style={{ 
+        padding: '20px 40px', 
+        borderBottom: '1px solid var(--panel-border)',
+        display: 'flex',
+        alignItems: 'center',
+        background: 'rgba(15, 23, 42, 0.8)',
+        backdropFilter: 'blur(10px)'
+      }}>
+        <h1 style={{ 
+          fontSize: '1.5rem', 
+          letterSpacing: '2px', 
+          color: 'var(--accent-cyan)',
+          textShadow: '0 0 10px var(--accent-cyan-glow)',
+          margin: 0
+        }}>
+          DIGITAL TWIN <span style={{ color: 'var(--text-secondary)' }}>//</span> CORE CONTROL
+        </h1>
+      </header>
+
+      <main style={{ 
+        flex: 1, 
+        display: 'flex', 
+        padding: '30px', 
+        gap: '30px',
+        height: 'calc(100vh - 80px)'
+      }}>
+        
+        {/* Left Column: Drawing Studio */}
+        <section className="glass-panel" style={{ flex: '1', display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
+           <DrawingStudio />
+        </section>
+
+        {/* Right Column: Dashboard */}
+        <section className="glass-panel" style={{ flex: '1.5', display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
+           <Dashboard floorPlanJSON={dummyFloorPlanJSON} />
+        </section>
+
+      </main>
     </div>
   )
 }
