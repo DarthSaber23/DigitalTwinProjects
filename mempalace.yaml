@@ -1,0 +1,15 @@
+wing: digital_twin_projects
+rooms:
+- name: handover
+  description: Files from Handover/
+  keywords:
+  - handover
+  - handover
+- name: main
+  description: Files from main/
+  keywords:
+  - main
+  - main
+- name: general
+  description: Files that don't fit other rooms
+  keywords: []
